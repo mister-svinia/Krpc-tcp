@@ -1,0 +1,23 @@
+[versions]
+kotlin = "2.2.0"
+# Krpc & KTor
+krpc = "0.9.1"
+ktor = "3.2.3"
+# Android
+agp = "8.10.0"
+android-compileSdk = "36"
+android-minSdk = "24"
+android-targetSdk = "36"
+
+[libraries]
+krpc-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-rpc-krpc-core", version.ref = "krpc" }
+krpc-client = { group = "org.jetbrains.kotlinx", name = "kotlinx-rpc-krpc-client", version.ref = "krpc" }
+krpc-server = { group = "org.jetbrains.kotlinx", name = "kotlinx-rpc-krpc-server", version.ref = "krpc" }
+ktor-network = { group = "io.ktor", name = "ktor-network", version.ref = "ktor" }
+krpc-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-rpc-krpc-serialization-json", version.ref = "krpc" }
+
+[plugins]
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+krpc = { id = "org.jetbrains.kotlinx.rpc.plugin", version.ref = "krpc" }
